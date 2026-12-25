@@ -1,6 +1,6 @@
 
-// Name: Jephthah Akunnor Annor
-// Student ID: 22467966
+// Name- Jephthah Akunnor Annor
+// Student ID - 22467966
 // Question 4: Abstraction
 
 public class EmailNotification extends Notification implements Schedulable {
