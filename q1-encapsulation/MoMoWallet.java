@@ -1,6 +1,6 @@
 /*
-Name: Jephthah Akunnor Annor
-Student ID: 22467966
+Name - Jephthah Akunnor Annor
+Student ID - 22467966
 Question: 1 - Encapsulation
 */
 import java.util.Locale;
