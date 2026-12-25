@@ -5,7 +5,7 @@
 ### Student Information
 - Name: Jephthah Akunnor Annor
 - Student ID: 22467966
-- GitHub Repository: https://github.com/Jefff-AA/dcit-assignment1-java-22467966.git
+- GitHub Repository: https://github.com/Jefff-AA/dcit201-assignment1-java-22467966
 
 ## Question 1: Encapsulation 
 
@@ -212,6 +212,6 @@ The error occurs because "Notification" is an abstract class. Abstract classes c
 
 "Schedulable" is an interface because it defines a behaviour that different notification classes can implement without requiring them to share a parent class specifically for scheduling. This allows SMS and Email notifications to support scheduling, while Push notifications do not.
 
-## AI Usage Statementt
+## AI Usage Statement
 
 I used ChatGPT to understand Java concepts, troubleshoot errors,and receive guidance while developing and testing my assignment. I reviewed and tested the code and worked to understand how it works.
