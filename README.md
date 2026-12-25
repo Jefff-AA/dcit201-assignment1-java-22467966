@@ -212,6 +212,6 @@ The error occurs because "Notification" is an abstract class. Abstract classes c
 
 "Schedulable" is an interface because it defines a behaviour that different notification classes can implement without requiring them to share a parent class specifically for scheduling. This allows SMS and Email notifications to support scheduling, while Push notifications do not.
 
-## AI Usage Statement
+## AI Usage Statementt
 
 I used ChatGPT to understand Java concepts, troubleshoot errors,and receive guidance while developing and testing my assignment. I reviewed and tested the code and worked to understand how it works.
